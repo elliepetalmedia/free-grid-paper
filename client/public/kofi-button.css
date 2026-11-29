@@ -1,0 +1,23 @@
+.kofi-button {
+  display: inline-flex;
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: center;
+  min-width: 139px;
+  min-height: 30px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: #eb6e0e;
+  color: #111827;
+  font: 700 11px/1.25 system-ui, sans-serif;
+  text-decoration: none;
+}
+
+.kofi-button:hover {
+  background: #f4832e;
+}
+
+.kofi-button:focus-visible {
+  outline: 2px solid #eb6e0e;
+  outline-offset: 3px;
+}

@@ -2,6 +2,8 @@ import { Switch, Route } from "wouter";
 import { queryClient } from "./lib/queryClient";
 import { QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
+import { KofiButton } from "@/components/layout/KofiButton";
+import { SitePromises } from "@/components/layout/SitePromises";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import Home from "@/pages/home";
 import FAQ from "@/pages/faq";
@@ -43,6 +45,10 @@ function App() {
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
         <Toaster />
+        <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1.5 border-b border-sidebar-border bg-sidebar px-4 py-1.5">
+          <SitePromises />
+          <KofiButton />
+        </div>
         <Router />
       </TooltipProvider>
     </QueryClientProvider>
