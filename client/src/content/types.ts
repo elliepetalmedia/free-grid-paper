@@ -56,6 +56,7 @@ export interface ContentSection {
   heading: string;
   body: string;
   items?: string[];
+  links?: { label: string; href: string }[];
 }
 
 export interface SeoEntry {

@@ -89,7 +89,10 @@ function renderSections(entry: IndexableEntry | SitePageEntry) {
       const items = section.items?.length
         ? `<ul>${section.items.map((item) => `<li>${escapeHtml(item)}</li>`).join('')}</ul>`
         : '';
-      return `<section><h2>${escapeHtml(section.heading)}</h2><p>${escapeHtml(section.body)}</p>${items}</section>`;
+      const links = section.links?.length
+        ? `<ul>${section.links.map(({ href, label }) => `<li><a href="${escapeHtml(href)}">${escapeHtml(label)}</a></li>`).join('')}</ul>`
+        : '';
+      return `<section><h2>${escapeHtml(section.heading)}</h2><p>${escapeHtml(section.body)}</p>${items}${links}</section>`;
     })
     .join('');
 }

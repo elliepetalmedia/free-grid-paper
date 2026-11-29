@@ -72,6 +72,13 @@ export function EntryContent({
               {section.items.map((item) => <li key={item}>{item}</li>)}
             </ul>
           )}
+          {section.links?.length ? (
+            <ul className="mt-3 list-disc space-y-2 pl-5">
+              {section.links.map(({ href, label }) => (
+                <li key={href}><a href={href} className="text-primary underline">{label}</a></li>
+              ))}
+            </ul>
+          ) : null}
         </section>
       ))}
 

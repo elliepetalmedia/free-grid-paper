@@ -164,17 +164,68 @@ export const sitePages: SitePageEntry[] = [
     canonicalPath: '/privacy',
     indexable: true,
     title: 'Privacy Policy | FreeGridPaper',
-    description: 'Privacy information for FreeGridPaper and its browser-based PDF generator.',
+    description: 'How FreeGridPaper handles local PDF generation, browser storage, Google Analytics, site hosting, email, and optional Ko-fi support.',
     h1: 'Privacy Policy',
-    summary: 'FreeGridPaper generates PDFs in your browser and stores custom settings locally on your device.',
-    answerSummary: 'FreeGridPaper performs paper generation in the browser and stores saved settings locally on the device. This reduces the amount of personal content that needs to leave the user’s machine during normal use.',
-    updatedAt,
+    summary: 'Ellie Petal Media publishes FreeGridPaper.com. This policy explains what stays on your device, what information is shared with service providers, and what choices you have.',
+    updatedAt: '2026-11-28',
     previewImage,
     socialImage,
     body: [
       {
-        heading: 'Browser-based generation',
-        body: 'Your paper settings are used locally to render previews and PDFs. Saved settings use browser storage on your device.',
+        heading: 'PDFs, settings, and share links',
+        body: 'FreeGridPaper generates previews and downloadable PDFs in your browser. The generator does not upload your PDF files. It uses browser storage for generator settings and named presets, and a service worker may cache site files for faster loading and offline use. FreeGridPaper does not display ads or require an account.',
+        items: [
+          'Your saved settings and presets remain on the device and browser where you saved them until you delete them or clear the site’s browser storage.',
+          'If you use Copy Link, the copied URL contains your current generator settings. Anyone you share that link with can read those settings. Loading or sharing that URL may also expose it to hosting and analytics services or the service you use to share it.',
+        ],
+      },
+      {
+        heading: 'Hosting and site operation',
+        body: 'Our hosting provider, Netlify, receives technical information when your browser requests a page or file, such as your IP address, browser information, requested URL, and request time. Hosting infrastructure may log this information to deliver the site, protect it from abuse, and diagnose service problems.',
+        links: [{ label: 'Netlify privacy policy', href: 'https://www.netlify.com/privacy/' }],
+      },
+      {
+        heading: 'Google Analytics and cookies',
+        body: 'We use Google Analytics to understand traffic, identify useful templates, and improve the site. Google Analytics can set first-party cookies such as _ga and receive information such as page URLs and titles, referrers, browser and device information, usage identifiers, and approximate location. Our custom events measure actions such as selecting a template, copying a share link, and downloading PDFs. Depending on the event, we send details such as the paper type, page size, batch count, or referring service. These events do not include the contents of your generated PDF.',
+        items: [
+          'You can manage cookies and site data in your browser or use Google’s Analytics opt-out add-on where supported. Clearing site data also removes your saved settings and presets.',
+          'Google’s Analytics property settings govern how long identifiable event and user data are stored in Analytics.',
+        ],
+        links: [
+          { label: 'How Google uses data from sites that use its services', href: 'https://policies.google.com/technologies/partner-sites' },
+          { label: 'Google Analytics retention controls', href: 'https://support.google.com/analytics/answer/7667196' },
+          { label: 'Google Analytics opt-out add-on', href: 'https://tools.google.com/dlpage/gaoptout' },
+        ],
+      },
+      {
+        heading: 'Optional support through Ko-fi',
+        body: 'The support button loads code and an icon from Ko-fi’s CDN and requests a font from Google Fonts. These requests can expose technical information, such as your IP address and browser details, before you click the button. If you choose to support us, you continue on Ko-fi, where Ko-fi and the payment provider handle the transaction under their own privacy policies. FreeGridPaper does not collect your card details through the generator.',
+        items: [
+          'Ko-fi or its payment provider may share your name or display name, email address, tip message, and transaction information with Ellie Petal Media. We use these details to administer and record support payments and respond to related inquiries.',
+          'Your display name and any public tip message may appear on Ko-fi according to the options you choose there.',
+        ],
+        links: [
+          { label: 'Ko-fi privacy and cookie policy', href: 'https://more.ko-fi.com/privacy' },
+          { label: 'What Ko-fi shares with creators', href: 'https://help.ko-fi.com/hc/en-us/articles/360009392953-What-information-do-supporters-share-Public-private-options' },
+          { label: 'Google Fonts privacy information', href: 'https://developers.google.com/fonts/faq/privacy' },
+        ],
+      },
+      {
+        heading: 'Email and disclosure',
+        body: 'If you email Ellie Petal Media, we receive your email address and the information you choose to send. We use it to reply and follow up on your request. Our email and other service providers may handle information to provide their services. We may also disclose information when required by law or to protect the site or someone’s rights or safety.',
+      },
+      {
+        heading: 'Retention, security, and international processing',
+        body: 'Retention depends on the type of information and why it is needed. Correspondence may be kept to resolve and document requests. Transaction records may be kept for accounting, tax, or legal obligations. Providers handle their own logs and records under their policies and settings. Providers may process information in countries other than yours. The site uses HTTPS in production. Please avoid sending sensitive information by email or in shared links.',
+      },
+      {
+        heading: 'Your choices and privacy requests',
+        body: 'Depending on where you live, you may have rights to access, correct, delete, or obtain a copy of personal information, to object to or restrict certain processing, or to complain to your local privacy regulator. Email Ellie Petal Media to make a request or ask a question. We may need to confirm your identity or ask for the details needed to find the relevant information. For information held by Ko-fi or a payment provider, you can also contact that provider directly.',
+        links: [{ label: 'Email legal@freegridpaper.com', href: 'mailto:legal@freegridpaper.com' }],
+      },
+      {
+        heading: 'Changes to this policy',
+        body: 'We publish changes on this page and update the revision date when the policy changes.',
       },
     ],
   },

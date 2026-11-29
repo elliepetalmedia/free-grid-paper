@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <title>Support me on Ko-fi</title>
+  <link rel="stylesheet" href="/kofi-button.css">
+  <style>
+    body { margin: 0; }
+    body > .btn-container { width: 100%; min-width: 0; }
+    .btn-container > a.kofi-button {
+      display: flex !important;
+      min-width: 0;
+      height: 30px;
+      padding: 0 10px !important;
+      border-radius: 6px;
+      box-shadow: none;
+    }
+    .btn-container .kofitext {
+      color: #111827 !important;
+      line-height: 1.25 !important;
+    }
+    .btn-container ~ .kofi-button { display: none; }
+    @media (prefers-reduced-motion: reduce) {
+      .kofitext img.kofiimg { animation: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <script type="text/javascript" src="https://storage.ko-fi.com/cdn/widget/Widget_2.js"></script>
+  <script type="text/javascript">
+    if (window.kofiwidget2) {
+      kofiwidget2.init('Support me on Ko-fi', '#ff7a14', 'P5G82BHOFO');
+      kofiwidget2.draw();
+    }
+  </script>
+  <a class="kofi-button" href="https://ko-fi.com/P5G82BHOFO" target="_blank" rel="noopener noreferrer">Support me on Ko-fi</a>
+</body>
+</html>
