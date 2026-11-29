@@ -1,5 +1,7 @@
 import { Link } from 'wouter';
 import { Button } from '@/components/ui/button';
+import { KofiButton } from '@/components/layout/KofiButton';
+import { SitePromises } from '@/components/layout/SitePromises';
 import type { ReactNode } from 'react';
 
 interface PageLayoutProps {
@@ -11,9 +13,13 @@ export function PageLayout({ children }: PageLayoutProps) {
     <div className="min-h-screen bg-background text-foreground">
       <header className="border-b border-sidebar-border bg-sidebar">
         <div className="max-w-6xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-3">
-          <Link href="/templates" className="text-xl font-bold text-primary">
-            FreeGridPaper
-          </Link>
+          <div className="flex flex-col items-start gap-1.5">
+            <Link href="/templates" className="text-xl font-bold text-primary">
+              FreeGridPaper
+            </Link>
+            <SitePromises />
+            <KofiButton />
+          </div>
           <nav className="flex flex-wrap items-center gap-2 text-sm">
             <Link href="/templates" className="text-foreground hover:text-primary">Templates</Link>
             <Link href="/category/graph-and-grid-paper" className="text-foreground hover:text-primary">Grid Paper</Link>

@@ -8,8 +8,9 @@ import { Slider } from '@/components/ui/slider';
 import { Switch } from '@/components/ui/switch';
 import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip';
 import { Download, Info, X, Share2, Check } from 'lucide-react';
+import { KofiButton } from '@/components/layout/KofiButton';
 import { SEOContent } from '@/components/layout/SEOContent';
-import { AdBanner } from '@/components/layout/AdBanner';
+import { SitePromises } from '@/components/layout/SitePromises';
 import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogTrigger } from '@/components/ui/dialog';
 import { trackEvent } from '@/lib/analytics';
 import { setCanonicalAndRobots } from '@/hooks/use-page-metadata';
@@ -1312,6 +1313,8 @@ export default function Home() {
               <p className="text-sm text-muted-foreground">
                 Generate custom printable paper
               </p>
+              <SitePromises className="mt-3" />
+              <KofiButton className="mt-3" />
             </div>
 
             <div className="space-y-4">
@@ -2858,7 +2861,6 @@ export default function Home() {
       </div>
 
       <SEOContent paperType={settings.paperType} />
-      <AdBanner />
 
       <footer className="bg-sidebar border-t border-sidebar-border py-8">
         <div className="max-w-3xl mx-auto px-4 md:px-6">

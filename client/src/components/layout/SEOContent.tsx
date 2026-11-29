@@ -17,11 +17,11 @@ export const SEOContent: React.FC<SEOContentProps> = ({ paperType }) => {
   const popularPresets = getPresetsForTemplate(template.id).slice(0, 4);
 
   return (
-    <section className="w-full bg-white border-t border-sidebar-border mt-12 py-12">
+    <section className="w-full bg-background border-t border-sidebar-border mt-12 py-12">
       <div className="max-w-4xl mx-auto px-6">
         <h2 className="text-2xl font-bold mb-4 text-primary">{template.h1}</h2>
-        <div className="prose prose-slate max-w-none text-slate-700">
-          <p>{template.summary}</p>
+        <div className="max-w-none text-foreground">
+          <p className="leading-7 text-muted-foreground">{template.summary}</p>
           <EntryContent
             answerSummary={template.answerSummary}
             bestFor={template.bestFor}
@@ -30,8 +30,8 @@ export const SEOContent: React.FC<SEOContentProps> = ({ paperType }) => {
             relatedQuestions={template.relatedQuestions}
             updatedAt={template.updatedAt}
           />
-          <div className="mt-8 pt-4 border-t border-slate-200">
-            <p className="text-sm font-semibold text-slate-600 mb-2">Explore more:</p>
+          <div className="mt-8 pt-4 border-t border-sidebar-border">
+            <p className="text-sm font-semibold text-muted-foreground mb-2">Explore more:</p>
             <div className="flex flex-wrap gap-4 text-sm text-primary">
               {category && <Link href={category.path}>{category.h1}</Link>}
               <Link href="/templates">All Templates</Link>
