@@ -1,9 +1,27 @@
+.kofi-row {
+  display: grid;
+  justify-items: center;
+  align-items: center;
+  gap: 6px 12px;
+}
+
+@media (min-width: 30rem) {
+  .kofi-row {
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  }
+
+  .kofi-row > :first-child {
+    justify-self: start;
+  }
+}
+
 .kofi-button {
   display: inline-flex;
   box-sizing: border-box;
   align-items: center;
   justify-content: center;
-  min-width: 139px;
+  width: 185px;
+  max-width: 100%;
   min-height: 30px;
   padding: 4px 10px;
   border-radius: 6px;

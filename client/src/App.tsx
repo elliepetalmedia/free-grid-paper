@@ -45,7 +45,7 @@ function App() {
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
         <Toaster />
-        <div className="flex flex-wrap items-center justify-between gap-x-3 gap-y-1.5 border-b border-sidebar-border bg-sidebar px-4 py-1.5">
+        <div className="kofi-row border-b border-sidebar-border bg-sidebar px-4 py-1.5">
           <SitePromises />
           <KofiButton />
         </div>
